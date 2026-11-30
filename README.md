@@ -25,7 +25,7 @@ A deep learning-based **multi-label text classification** system that detects an
 
 ## 🎯 Overview
 
-This project implements a sophisticated toxic comment classification system that can analyze text and identify multiple types of toxicity simultaneously. Unlike binary classification, this model performs **multi-label classification**, meaning a single comment can be flagged for multiple toxicity types at once.
+This project implements a toxic comment classification model that can analyze text and identify multiple types of toxicity simultaneously. Unlike binary classification, this model performs **multi-label classification**, meaning a single comment can be flagged for multiple toxicity types at once.
 
 The model is trained on the **Jigsaw Toxic Comment Classification Challenge** dataset, containing approximately 160,000 human-labeled comments from Wikipedia talk pages.
 
@@ -298,11 +298,11 @@ The model achieves strong performance on the test set, particularly for the more
 
 | Metric | Score |
 | :--- | :--- |
-| Overall Macro AUC-ROC | ~0.95+ |
-| Overall Macro F1-Score | Varies by class imbalance |
-| Binary Accuracy | ~0.98+ |
+| Overall Macro AUC-ROC | 0.985 (notebook run) |
+| Overall Macro F1-Score | 0.42 (toxic 0.88, obscene 0.86, insult 0.70, severe_toxic 0.10, threat 0.00, identity_hate 0.00) |
+| Binary Accuracy | ~0.98 (training metric, inflated by the many non-toxic labels) |
 
-> **Note**: Actual performance depends on training conditions and random initialization.
+> **Note**: Numbers come from the notebook run. The model is weak on the rare classes (threat, identity_hate, severe_toxic). Status: prototype.
 
 ## 🤝 Contributing
 
